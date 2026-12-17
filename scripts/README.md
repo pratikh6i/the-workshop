@@ -6,6 +6,24 @@ This directory contains automation and operational utility scripts for **The Wor
 
 ## 🛡️ Cloud Security & Auditing
 
+### `scc_csv_to_excel_cleaner.py` 📊⚡
+High-speed, multi-threaded **SCC Raw CSV → Clean Excel (`.xlsx`) Converter** for **all** SCC finding categories (OS/Software vulnerabilities, Public IP, IAM, Firewall, Threat, Misconfigurations).
+
+- **macOS Multi-File Picker**: Opens native Finder dialog (hold `⌘ Command` to select multiple raw CSVs at once), or pass `--csv file1.csv file2.csv`.
+- **Column & Empty-Column Cleanup**: Retains required SCC columns with normalized `Project Name` first, and automatically removes any 100% empty columns in parallel.
+- **Multi-Sheet Output**: Generates `Executive_Summary`, `All_Findings`, and separate formatted project-wise tabs, then prints the final `.xlsx` path.
+
+#### Usage:
+```bash
+# Open macOS Finder multi-file picker
+python3 scripts/scc_csv_to_excel_cleaner.py
+
+# Or pass CSV files directly
+python3 scripts/scc_csv_to_excel_cleaner.py --csv export1.csv export2.csv
+```
+
+---
+
 ### `gke_upgrade_audit.py` ☸️🛡️
 Comprehensive, **strictly read-only** Google Kubernetes Engine (GKE) Cluster Upgrade & Health Audit Engine.
 
