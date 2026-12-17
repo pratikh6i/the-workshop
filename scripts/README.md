@@ -6,7 +6,7 @@ This directory contains automation and operational utility scripts for **The Wor
 
 ## 🛡️ Cloud Security & Auditing
 
-### `scc_csv_to_excel_cleaner.py` 📊⚡
+### `serve-it-clean.py` 📊⚡
 High-speed, multi-threaded **SCC Raw CSV → Clean Excel (`.xlsx`) Converter** for **all** SCC finding categories (OS/Software vulnerabilities, Public IP, IAM, Firewall, Threat, Misconfigurations).
 
 - **macOS Multi-File Picker**: Opens native Finder dialog (hold `⌘ Command` to select multiple raw CSVs at once), or pass `--csv file1.csv file2.csv`.
@@ -16,10 +16,10 @@ High-speed, multi-threaded **SCC Raw CSV → Clean Excel (`.xlsx`) Converter** f
 #### Usage:
 ```bash
 # Open macOS Finder multi-file picker
-python3 scripts/scc_csv_to_excel_cleaner.py
+python3 scripts/serve-it-clean.py
 
 # Or pass CSV files directly
-python3 scripts/scc_csv_to_excel_cleaner.py --csv export1.csv export2.csv
+python3 scripts/serve-it-clean.py --csv export1.csv export2.csv
 ```
 
 ---
